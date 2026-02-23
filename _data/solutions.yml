@@ -1,0 +1,20 @@
+- name: Cloud Video Exchange
+  image: /assets/images/video-exchange.png
+  link:
+  description: Master Video Management solution on the cloud.
+- name: Analytics Platform
+  link:
+  image: /assets/images/analytics-platform.jpg
+  description: Analytics systems and engines, for both video and non-video content workflows.
+- name: Cloud Solutions
+  link:
+  image: /assets/images/cloud-solutions.jpg
+  description: Our certified team of cloud-native architects in Azure, AWS and Google cloud.
+- name: Smart Audio Visual
+  link:
+  image: /assets/images/audio-visual.jpg
+  description: True collaborative environments are bi-directional. And interactions can be in various means and methods. Talk to us, and tell us how you envision your experience to be.
+- name: Mobile Video Sharing
+  link:
+  image: /assets/images/emergency-video.jpg
+  description: Allows for live video streaming to be initiated to any mobile phone.
